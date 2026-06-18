@@ -1,0 +1,21 @@
+{
+    "model_name": "XGBoost Classifier",
+    "selected_threshold": 0.5,
+    "test_metrics": {
+        "accuracy": 0.8065,
+        "precision": 0.8084,
+        "recall": 0.8036,
+        "f1_score": 0.806,
+        "roc_auc": 0.8727,
+        "confusion_matrix": [
+            [
+                136,
+                32
+            ],
+            [
+                33,
+                135
+            ]
+        ]
+    }
+}
